@@ -1,0 +1,11 @@
+---
+description: The Cursor plugin for OKR for Jira. The Forge app is RMK-Labs/jira-okr.
+globs: "**/*"
+alwaysApply: false
+---
+`okr-for-jira-cursor` holds only the Cursor plugin for OKR for Jira. `RMK-Labs/jira-okr`
+is the Forge app.
+
+- Keep changes here to the Cursor plugin: `.cursor-plugin/`, `mcp.json`, `assets/`, and
+  this repository's docs.
+- Do not add Forge resolvers or custom UI here. They belong in `RMK-Labs/jira-okr`.
