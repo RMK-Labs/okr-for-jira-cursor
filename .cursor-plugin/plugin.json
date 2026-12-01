@@ -1,0 +1,22 @@
+{
+  "name": "okr-for-jira",
+  "displayName": "OKR for Jira",
+  "version": "1.0.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Find, check in on, and update OKRs in OKR for Jira.",
+  "author": {
+    "name": "RMK Labs",
+    "email": "support@rmk-labs.com"
+  },
+  "publisher": "RMK Labs",
+  "homepage": "https://rmk-labs.atlassian.net/wiki/spaces/OKR/pages/335282207",
+  "repository": "https://github.com/RMK-Labs/okr-for-jira-cursor",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["jira", "okr", "mcp", "atlassian"],
+  "category": "integrations",
+  "tags": ["mcp", "jira", "okr"],
+  "mcpServers": "./mcp.json"
+}

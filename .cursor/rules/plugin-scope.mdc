@@ -1,0 +1,10 @@
+---
+description: This repository holds only the Cursor plugin for OKR for Jira.
+globs: "**/*"
+alwaysApply: false
+---
+This repository holds only the Cursor plugin for OKR for Jira.
+
+- Keep changes here to the Cursor plugin: `.cursor-plugin/`, `mcp.json`, `assets/`, and
+  this repository's docs.
+- Do not add Forge app code, such as resolvers or custom UI. It does not belong here.

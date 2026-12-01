@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "okr-for-jira": {
+      "type": "http",
+      "url": "https://mcp.atlassian.com/forge/cf8b6e07-6bfb-4bee-9c47-e5da71fd33f8"
+    }
+  }
+}
