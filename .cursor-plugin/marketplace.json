@@ -1,0 +1,20 @@
+{
+  "name": "okr-for-jira",
+  "owner": {
+    "name": "RMK Labs",
+    "email": "support@rmk-labs.com"
+  },
+  "metadata": {
+    "description": "OKR for Jira for Cursor."
+  },
+  "plugins": [
+    {
+      "name": "okr-for-jira",
+      "source": ".",
+      "description": "Find, check in on, and update OKRs in OKR for Jira.",
+      "minClientVersions": {
+        "cursor": "3.13.0"
+      }
+    }
+  ]
+}
